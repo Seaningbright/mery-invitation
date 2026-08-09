@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="A hangout invitation for Mery Joyce Cacayoren." />
+    <meta name="description" content="A hangout invitation for Maryjoyce Cacayoren." />
     <meta name="theme-color" content="#2d1a3b" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
-    <title>For Mery Joyce</title>
+    <title>For Maryjoyce</title>
     <style>
       :root { --night:#2d1a3b; --ink:#34233c; --soft:#715d76; --paper:#fffaf4; --pink:#b9607d; --lilac:#e3d7f7; --gold:#ffe6a0; --green:#4e7b6d; --serif:"Playfair Display", Georgia, serif; --sans:"DM Sans", Arial, sans-serif; }
       * { box-sizing:border-box; }
@@ -21,12 +21,13 @@
       .intro { max-width:39ch; margin:20px auto 27px; color:var(--soft); line-height:1.65; }
       .panel { display:none; } .panel.active { display:block; animation:in .42s cubic-bezier(.2,.8,.2,1) both; }
       .choice-list { display:grid; gap:10px; }
-      button,input { font:inherit; } button { cursor:pointer; } button:focus-visible,input:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+      button,input,textarea { font:inherit; } button { cursor:pointer; } button:focus-visible,input:focus-visible,textarea:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
       .choice,.primary,.back { width:100%; border:0; transition:transform .17s ease,box-shadow .17s ease,background .17s ease; } .trap { position:absolute; left:-10000px; width:1px; height:1px; opacity:0; }
       .choice { min-height:55px; padding:14px 17px; color:#513a59; font-size:.97rem; font-weight:700; text-align:left; background:rgba(255,255,255,.61); border:1px solid rgba(124,85,131,.18); border-radius:14px; }
       .choice:hover { background:#fff; border-color:rgba(190,101,130,.52); box-shadow:0 10px 20px rgba(75,36,82,.09); transform:translateY(-2px); }
       label { display:block; margin:24px 0 10px; color:#533a5c; font-size:.88rem; font-weight:700; text-align:left; }
       input[type=date] { display:block; width:100%; min-height:54px; padding:12px 14px; color:var(--ink); background:rgba(255,255,255,.7); border:1px solid rgba(124,85,131,.23); border-radius:14px; }
+      textarea { display:block; width:100%; min-height:96px; padding:12px 14px; resize:vertical; color:var(--ink); line-height:1.5; background:rgba(255,255,255,.7); border:1px solid rgba(124,85,131,.23); border-radius:14px; }
       .primary { min-height:54px; margin-top:18px; padding:14px 20px; color:#fff; font-weight:700; background:#392145; border-radius:999px; box-shadow:0 12px 23px rgba(52,28,62,.23); } .primary:hover { background:#563363; transform:translateY(-2px); }
       .back { margin-top:16px; padding:7px; color:#846c88; font-size:.84rem; font-weight:600; text-decoration:underline; text-underline-offset:4px; background:transparent; } .back:hover { color:#593a60; }
       .helper,.status { margin:18px auto 0; color:#806d86; font-size:.82rem; line-height:1.55; } .status { min-height:1.55em; color:#a14263; font-weight:600; } .status.success { color:var(--green); }
@@ -39,15 +40,15 @@
   </head>
   <body>
     <main class="page"><section class="card" aria-labelledby="page-title">
-      <p class="kicker">for Mery Joyce Cacayoren</p><div class="heart" aria-hidden="true">♥</div>
+      <p class="kicker">for Maryjoyce Cacayoren</p><div class="heart" aria-hidden="true">♥</div>
       <form id="reply-form" method="POST" action="https://formsubmit.co/sesu.flores.au@phinmaed.com">
-        <input type="hidden" id="answer" name="answer" /><input type="hidden" id="time" name="hangout_time" /><input type="hidden" id="place" name="place" /><input type="hidden" name="_subject" value="New hangout choice from Mery Joyce" /><input type="hidden" name="_template" value="table" />
-        <section class="panel active" id="welcome" aria-labelledby="page-title"><h1 id="page-title">This is an invitation for <em>Mery Joyce Cacayoren.</em></h1><p class="intro">Proceed to see what it is.</p><button class="primary" type="button" data-next="invite">Proceed →</button></section>
+        <input type="hidden" id="answer" name="answer" /><input type="hidden" id="time" name="hangout_time" /><input type="hidden" id="place" name="place" /><input type="hidden" name="_subject" value="New hangout choice from Maryjoyce Cacayoren" /><input type="hidden" name="_template" value="table" />
+        <section class="panel active" id="welcome" aria-labelledby="page-title"><h1 id="page-title">This is an invitation for <em>Maryjoyce Cacayoren.</em></h1><p class="intro">Proceed to see what it is.</p><button class="primary" type="button" data-next="invite">Proceed →</button></section>
         <section class="panel" id="invite" aria-labelledby="invite-title" aria-hidden="true"><h2 id="invite-title">I would like to invite you to <em>hang out.</em></h2><p class="intro">What do you say?</p><div class="choice-list"><button class="choice" type="button" data-answer="Okay">Okay, tell me more</button><button class="choice" type="button" data-answer="No, thank you">I don't like it</button></div></section>
         <section class="panel" id="nudge" aria-labelledby="nudge-title" aria-hidden="true"><h2 id="nudge-title">wala kang magagawa, <em>so choose</em></h2><p class="intro">Click okay to proceed.</p><div class="choice-list"><button class="choice" type="button" data-next="time-panel">Okay, proceed</button><button class="choice" type="button" data-repeat>I don't like it</button></div></section>
         <section class="panel" id="time-panel" aria-labelledby="time-title" aria-hidden="true"><h2 id="time-title">What time <em>works?</em></h2><p class="intro">Choose your preferred time for our hangout.</p><div class="choice-list"><button class="choice" type="button" data-time="Morning">Morning</button><button class="choice" type="button" data-time="Lunch">Lunch</button><button class="choice" type="button" data-time="Dinner">Dinner</button><button class="choice" type="button" data-time="Night out">Night out</button></div><button class="back" type="button" data-next="invite">Go back</button></section>
         <section class="panel" id="place-panel" aria-labelledby="place-title" aria-hidden="true"><h2 id="place-title">Choose a <em>place.</em></h2><p class="intro">Pick the kind of hangout you would enjoy.</p><div class="choice-list"><button class="choice" type="button" data-place="Mall">Mall</button><button class="choice" type="button" data-place="Cinema">Cinema</button><button class="choice" type="button" data-place="Coffee">Coffee</button><button class="choice" type="button" data-place="Somewhere private">Somewhere private</button></div><button class="back" type="button" data-next="time-panel">Go back</button></section>
-        <section class="panel" id="date-panel" aria-labelledby="date-title" aria-hidden="true"><h2 id="date-title">Pick a <em>date.</em></h2><p class="intro">Choose the day that suits you best.</p><label for="date">Your preferred date</label><input id="date" name="preferred_date" type="date" required /><button class="primary" type="submit">Send my choice →</button><button class="back" type="button" data-next="place-panel">Go back</button></section>
+        <section class="panel" id="date-panel" aria-labelledby="date-title" aria-hidden="true"><h2 id="date-title">Pick a <em>date.</em></h2><p class="intro">Choose the day that suits you best.</p><label for="date">Your preferred date</label><input id="date" name="preferred_date" type="date" required /><label for="message">Leave a message <span class="optional">(optional)</span></label><textarea id="message" name="message" maxlength="500" placeholder="Write a message here..."></textarea><button class="primary" type="submit">Send my choice →</button><button class="back" type="button" data-next="place-panel">Go back</button></section>
       </form>
       <section class="panel" id="sent" aria-labelledby="sent-title" aria-hidden="true"><div class="sent-mark">✓</div><h2 id="sent-title">Choice <em>sent.</em></h2><p class="sent-copy">Your hangout preferences have been sent.</p></section>
       <p class="helper" id="delivery-note">Your response will be sent privately to sesu.flores.au@phinmaed.com after you submit it.</p><p class="status" id="status" role="status" aria-live="polite"></p>
